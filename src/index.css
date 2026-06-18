@@ -1,0 +1,105 @@
+/* ================================================================
+   EPGL Admin Panel — Design Tokens
+   Theme: Minimal White + Forest Green (Eco-Professional)
+   ================================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  /* ── Green Accent Scale ── */
+  --green-50:  #f0fdf4;
+  --green-100: #dcfce7;
+  --green-200: #bbf7d0;
+  --green-500: #22c55e;
+  --green-600: #16a34a;
+  --green-700: #15803d;
+  --green-800: #166534;
+  --green-900: #14532d;
+
+  /* ── Primary ── */
+  --primary:       #16a34a;
+  --primary-hover: #15803d;
+  --primary-light: #f0fdf4;
+  --primary-ring:  rgba(22, 163, 74, 0.16);
+
+  /* ── Sidebar ── */
+  --sidebar-bg:          #0f1f14;
+  --sidebar-border:      rgba(255,255,255,0.06);
+  --sidebar-text:        rgba(255,255,255,0.55);
+  --sidebar-text-dim:    rgba(255,255,255,0.25);
+  --sidebar-hover:       rgba(255,255,255,0.05);
+  --sidebar-active-bg:   rgba(34, 197, 94, 0.12);
+
+  /* ── Canvas ── */
+  --bg-body:    #f9fafb;
+  --bg-card:    #ffffff;
+  --bg-muted:   #f3f4f6;
+  --bg-input:   #f9fafb;
+
+  /* ── Borders ── */
+  --border:      #e5e7eb;
+  --border-light:#f3f4f6;
+
+  /* ── Text ── */
+  --text-900: #111827;
+  --text-700: #374151;
+  --text-500: #6b7280;
+  --text-400: #9ca3af;
+
+  /* ── Status ── */
+  --status-new-bg:          #fefce8; --status-new-text: #854d0e;
+  --status-assigned-bg:     #eff6ff; --status-assigned-text: #1d4ed8;
+  --status-inprogress-bg:   #fff7ed; --status-inprogress-text: #c2410c;
+  --status-resolved-bg:     #f0fdf4; --status-resolved-text:  #15803d;
+  --status-closed-bg:       #f3f4f6; --status-closed-text:    #6b7280;
+  --status-cancelled-bg:    #fef2f2; --status-cancelled-text: #dc2626;
+  --status-onhold-bg:       #faf5ff; --status-onhold-text:    #7c3aed;
+
+  /* ── Shadows ── */
+  --shadow-xs: 0 1px 2px rgba(0,0,0,0.05);
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.08), 0 1px 2px rgba(0,0,0,0.04);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.08);
+  --shadow-lg: 0 10px 24px rgba(0,0,0,0.10);
+  --shadow-xl: 0 20px 48px rgba(0,0,0,0.14);
+  --shadow-card: 0 0 0 1px rgba(0,0,0,0.05), 0 2px 8px rgba(0,0,0,0.06);
+
+  /* ── Radius ── */
+  --r-sm: 6px;
+  --r-md: 8px;
+  --r-lg: 12px;
+  --r-xl: 16px;
+  --r-full: 9999px;
+
+  /* ── Transitions ── */
+  --t-fast:   150ms ease;
+  --t-normal: 220ms cubic-bezier(0.4,0,0.2,1);
+
+  /* ── Font ── */
+  --font: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* ── Sidebar Width ── */
+  --sidebar-w: 240px;
+}
+
+/* ── Reset ── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--font);
+  background: var(--bg-body);
+  color: var(--text-900);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+#root { display: flex; min-height: 100vh; width: 100vw; overflow: hidden; }
+
+/* Scrollbar */
+::-webkit-scrollbar        { width: 5px; height: 5px; }
+::-webkit-scrollbar-track  { background: transparent; }
+::-webkit-scrollbar-thumb  { background: #d1d5db; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #9ca3af; }
+
+a { color: inherit; text-decoration: none; }
+button { font-family: var(--font); cursor: pointer; border: none; background: none; outline: none; }
+input, select, textarea { font-family: var(--font); outline: none; }
